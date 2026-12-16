@@ -1,0 +1,56 @@
+# ----------------------------- .NET build output -----------------------------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+publish/
+artifacts/
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+*.cache
+*.tlog
+
+# ------------------------------ Test results --------------------------------
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+TestResults/
+
+# ------------------------------- IDE / OS -----------------------------------
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------- Secrets -----------------------------------
+# Never commit real configuration. .env.example documents the required keys.
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+*.pfx
+*.snk
+
+# -------------------------------- Tooling -----------------------------------
+node_modules/
+.angular/
+dist/
+*.swp
+*~
