@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1180" viewBox="0 0 1400 1180" role="img" aria-label="Sequis Insurance Clean Architecture diagram">
+<title>Sequis Insurance — Clean Architecture</title>
+<rect width="1400" height="1180" fill="#ffffff"/>
+<text x="60" y="62" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="bold" fill="#0f172a" text-anchor="start">Sequis Insurance Application Management System</text>
+<text x="60" y="96" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5b6b84" text-anchor="start">Clean Architecture — dependencies point inward, the domain depends on nothing</text>
+<rect x="340" y="140" width="720" height="150" rx="16" ry="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="340" y="156" width="6" height="118" rx="3" ry="3" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="368" y="178" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#2563eb" text-anchor="start">Sequis.Insurance.Api</text>
+<text x="368" y="210" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">Controllers · Middleware · Validation filter · Swagger</text>
+<text x="368" y="234" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">Rate limiting · Authentication / authorization · wwwroot dashboard</text>
+<text x="368" y="258" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">Composition root — the only project that references every other layer</text>
+<rect x="100" y="350" width="520" height="160" rx="16" ry="16" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="100" y="366" width="6" height="128" rx="3" ry="3" fill="#7c3aed" stroke="none" stroke-width="0"/>
+<text x="128" y="388" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#7c3aed" text-anchor="start">Sequis.Insurance.Application</text>
+<text x="128" y="420" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">AuthService · ApplicationService · ImageService</text>
+<text x="128" y="444" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">DashboardService · DTOs · FluentValidation</text>
+<text x="128" y="468" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">PasswordPolicy · abstractions the outer layers implement</text>
+<rect x="780" y="350" width="520" height="160" rx="16" ry="16" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+<rect x="780" y="366" width="6" height="128" rx="3" ry="3" fill="#0891b2" stroke="none" stroke-width="0"/>
+<text x="808" y="388" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#0891b2" text-anchor="start">Sequis.Insurance.Infrastructure</text>
+<text x="808" y="420" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">EF Core DbContext · configurations · migrations</text>
+<text x="808" y="444" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">Repositories · unit of work · PBKDF2 hasher</text>
+<text x="808" y="468" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">JWT service · in-house PNG/JPEG decoder · clock</text>
+<rect x="100" y="580" width="1200" height="160" rx="16" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="100" y="596" width="6" height="128" rx="3" ry="3" fill="#059669" stroke="none" stroke-width="0"/>
+<text x="128" y="618" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#059669" text-anchor="start">Sequis.Insurance.Domain</text>
+<text x="128" y="650" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">InsuranceApplication · ApplicationImage · User · RefreshToken</text>
+<text x="128" y="674" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">ApplicationStatus + ApplicationStatusTransitions (the state machine)</text>
+<text x="128" y="698" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="normal" fill="#5b6b84" text-anchor="start">Typed exceptions — zero PackageReference entries</text>
+<polyline points="360,290 360,350" fill="none" stroke="#5b6b84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="360,350 355.05,341 364.95,341" fill="#5b6b84"/>
+<text x="372" y="326" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="start">depends on</text>
+<polyline points="1040,290 1040,350" fill="none" stroke="#5b6b84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1040,350 1035.05,341 1044.95,341" fill="#5b6b84"/>
+<text x="1052" y="326" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="start">depends on</text>
+<polyline points="360,510 360,580" fill="none" stroke="#5b6b84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="360,580 355.05,571 364.95,571" fill="#5b6b84"/>
+<text x="372" y="552" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="start">depends on</text>
+<polyline points="1040,510 1040,580" fill="none" stroke="#5b6b84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1040,580 1035.05,571 1044.95,571" fill="#5b6b84"/>
+<text x="1052" y="552" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="start">depends on</text>
+<polyline points="780,445 620,445" fill="none" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="620,445 629,440.05 629,449.95" fill="#0891b2"/>
+<text x="700" y="432" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0e7490" text-anchor="middle">implements</text>
+<polyline points="100,786 160,786" fill="none" stroke="#5b6b84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172" y="791" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5b6b84" text-anchor="start">compile-time reference</text>
+<polyline points="480,786 540,786" fill="none" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="552" y="791" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5b6b84" text-anchor="start">implements interfaces declared in the target layer</text>
+<text x="1000" y="791" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857" text-anchor="start">Domain has no outbound dependencies</text>
+<rect x="60" y="860" width="1280" height="280" rx="18" ry="18" fill="#f8fafc" stroke="#dbe3ee" stroke-width="2"/>
+<text x="100" y="896" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="start">Request pipeline — one request, top to bottom</text>
+<rect x="130" y="915" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="300.0" y="948.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Client</text>
+<rect x="530" y="915" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="700.0" y="948.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Rate limiter</text>
+<rect x="930" y="915" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="1100.0" y="948.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Authentication / Authorization</text>
+<rect x="930" y="990" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="1100.0" y="1023.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Controller</text>
+<rect x="530" y="990" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="700.0" y="1023.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">FluentValidation</text>
+<rect x="130" y="990" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="300.0" y="1023.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Application service</text>
+<rect x="130" y="1065" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="300.0" y="1098.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Repository</text>
+<rect x="530" y="1065" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="700.0" y="1098.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">EF Core / Npgsql</text>
+<rect x="930" y="1065" width="340" height="56" rx="10" ry="10" fill="#ffffff" stroke="#c7d2e3" stroke-width="1.5"/>
+<text x="1100.0" y="1098.0" font-family="DejaVu Sans, Liberation Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">PostgreSQL</text>
+<polyline points="470,943.0 492,943.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="492,943.0 483,938.05 483,947.95" fill="#94a3b8"/>
+<polyline points="870,943.0 892,943.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="892,943.0 883,938.05 883,947.95" fill="#94a3b8"/>
+<polyline points="1100.0,971 1100.0,990" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1100.0,990 1095.05,981 1104.95,981" fill="#94a3b8"/>
+<polyline points="930,1018.0 908,1018.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="908,1018.0 917,1013.05 917,1022.95" fill="#94a3b8"/>
+<polyline points="530,1018.0 508,1018.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="508,1018.0 517,1013.05 517,1022.95" fill="#94a3b8"/>
+<polyline points="300.0,1046 300.0,1065" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="300.0,1065 295.05,1056 304.95,1056" fill="#94a3b8"/>
+<polyline points="470,1093.0 492,1093.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="492,1093.0 483,1088.05 483,1097.95" fill="#94a3b8"/>
+<polyline points="870,1093.0 892,1093.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="892,1093.0 883,1088.05 883,1097.95" fill="#94a3b8"/>
+</svg>
